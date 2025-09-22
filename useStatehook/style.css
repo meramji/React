@@ -1,0 +1,25 @@
+body{
+    margin:0px;
+    padding:0px;
+    box-sizing: border-box;
+}
+#root{
+    height: 100vh;
+    background-color:lightcoral;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+.first{
+    background-color: rgba(128, 128, 128, 0.964);
+    height:200px;
+    width:350px;
+    text-align:center;
+}
+button{
+    height:85px;
+    font-size: 20px;
+    border-radius: 6px;
+    background-color: aliceblue;
+    margin-right: 10px;
+}
