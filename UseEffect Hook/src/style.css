@@ -1,0 +1,25 @@
+body{
+    margin:0px;
+    padding:0px;
+    box-sizing: border-box;
+    height:100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#root{
+    width:500px;
+    height:250px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    background-color:rgba(168, 70, 142, 0.493);
+    text-align:center;
+}
+button{
+    margin-top: 21px;
+    width:68px;
+    height:52px;
+    margin-right:11px;
+    font-size: 13px;
+    border:2px solid black;
+}
